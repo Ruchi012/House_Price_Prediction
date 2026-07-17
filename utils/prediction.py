@@ -7,7 +7,11 @@ import os
 import pickle
 import pandas as pd
 import numpy as np
-from HousePricePrediction.utils.preprocess import transform_data, NUMERICAL_COLS, CATEGORICAL_COLS
+from utils.preprocess import (
+    transform_data,
+    NUMERICAL_COLS,
+    CATEGORICAL_COLS,
+)
 
 def load_artifacts(directory: str) -> tuple:
     """
