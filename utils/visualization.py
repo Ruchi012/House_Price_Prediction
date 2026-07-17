@@ -7,7 +7,7 @@ import pandas as pd
 import numpy as np
 import plotly.express as px
 import plotly.graph_objects as go
-from HousePricePrediction.utils.preprocess import NUMERICAL_COLS
+from utils.preprocess import NUMERICAL_COLS
 
 # Set default plotly template
 THEME_TEMPLATE = "plotly_dark"
